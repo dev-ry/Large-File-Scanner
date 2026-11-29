@@ -18,5 +18,5 @@ requires Python 3.10
   pip install send2trash
 
 - enter directory you wish to scan, run
-python "C:\path\to\directory\large-file-scanner.py
+python "C:\path\to\directory\large-file-scanner.py"
   
