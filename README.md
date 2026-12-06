@@ -1,6 +1,10 @@
 # maintenance-scripts
 contains various scripts for different computer maintenance tasks
 
+# Windows Executable
+written with C#
+found in folder "windows-LargeFileScanner"
+
 # file-size-scanner.ps1
 run in Powershell, requires Administrator privileges
 - enter the directory you wish to scan, run:
